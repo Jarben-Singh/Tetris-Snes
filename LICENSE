@@ -1,21 +1,65 @@
-MIT License
+SNES TETRIS - NON-COMMERCIAL EDUCATIONAL LICENSE
 
-Copyright (c) 2026 SNES Tetris Project
+Copyright (c) 2026 SNES Tetris Project Contributors
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+1. PURPOSE
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+SNES Tetris is an unofficial, non-profit, student fan project, created to
+learn how to program the Super Nintendo hardware in assembly language. It is
+not for sale.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+2. PERMISSIONS
+
+Permission is granted, free of charge, to use, copy, study, modify and share
+the original material of this project (source code, documentation and original
+graphics), solely for non-commercial personal, educational or research
+purposes.
+
+3. CONDITIONS
+
+a) No commercial use is permitted. This includes selling or renting the
+   project, its compiled ROM or its derivative works; distributing them on
+   cartridges or other media for money; including them in paid products or
+   services; and earning advertising or donation revenue from them.
+
+b) Every copy or derivative work must retain this license, the copyright
+   notice and the fan project notice, including the in-game notice screen.
+
+c) Derivative works must be distributed under these same terms and must state
+   that they have been modified.
+
+d) The project and its derivative works must not be presented as official, or
+   as affiliated with, sponsored or authorized by Nintendo, The Tetris Company
+   or Tetris Holding.
+
+4. THIRD-PARTY RIGHTS
+
+Tetris (R) & (C) 1985-2026 Tetris Holding. Original game design by Alexey
+Pajitnov. Super Nintendo and SNES are trademarks of Nintendo.
+
+This project is not affiliated with, endorsed or licensed by Nintendo or The
+Tetris Company. All rights belong to their respective owners.
+
+This license does NOT grant any rights to third-party trademarks, names, game
+design, music, images or other material. It only covers the original
+contributions of the project contributors. Anyone who uses or distributes the
+project is responsible for obtaining any permissions required by applicable
+law.
+
+5. BUNDLED TOOLS
+
+Third-party programs and files in tools/ are not covered by this license and
+remain under their own licenses. WLA-DX is distributed under
+GPL-2.0-or-later (see tools/LICENSE).
+
+6. NO WARRANTY
+
+THE MATERIAL IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
 FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+AUTHORS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM THE
+MATERIAL OR ITS USE.
+
+7. TERMINATION
+
+Any breach of these terms automatically terminates the permissions granted.

@@ -34,4 +34,8 @@ tests/      Pruebas
 
 ## Licencia
 
-Ver [LICENSE](LICENSE).
+Proyecto de fans, estudiantil, no oficial y **sin fines de lucro**. Se permite usarlo, estudiarlo, modificarlo y compartirlo solo con fines no comerciales; no está a la venta.
+
+Tetris (R) y (C) 1985-2026 Tetris Holding. Diseño original de Alekséi Pázhitnov. Super Nintendo y SNES son marcas de Nintendo. Sin afiliación ni respaldo de Nintendo o The Tetris Company.
+
+Las herramientas de `tools/` conservan sus propias licencias. Ver los términos completos en [LICENSE](LICENSE).
