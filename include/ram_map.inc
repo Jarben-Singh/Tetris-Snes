@@ -69,6 +69,9 @@
 ; ---------- $3C : soft drop (engine/timing.asm) ----------
 .DEFINE SOFT_DROP_TIMER $3C   ; frames que faltan para la proxima caida con ABAJO
 
+; ---------- $3D-$3F : audio (engine/audio.asm) ----------
+.DEFINE AUDIO_PTR       $3D   ; 3 bytes: origen del bloque que se sube al SPC700
+
 ; ---------- $40-$5F : puntaje, nivel, lineas ----------
 ; Los llena ActivePieceApplyGravity (game/piece.asm) con el
 ; resultado de BoardClearLines; score.asm los usara para el
