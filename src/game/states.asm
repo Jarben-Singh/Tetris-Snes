@@ -60,6 +60,7 @@ StartGame:
     LDA GRAVITY_SPEED
     STA GRAVITY_TIMER           ; primera caida con el tiempo completo
     JSR ActivePieceInit
+    JSR MusicPlay               ; cancion de fondo desde el principio
 
     LDA #STATE_PLAYING
     STA GAME_STATE
@@ -86,6 +87,7 @@ GameOver:
     PHP
     A8
 
+    JSR MusicStop               ; la siguiente partida la vuelve a empezar
     JSR BoardClear
     JSR BoardRender
     JSR OamBufferInit           ; todos los sprites fuera de pantalla

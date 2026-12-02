@@ -63,7 +63,8 @@ SOURCES += $(wildcard $(GFX_DIR)/*.pal) \
            $(wildcard $(GFX_DIR)/*.tiles) \
            $(wildcard $(GFX_DIR)/*.map) \
            $(wildcard assets/thanks/*) \
-           $(wildcard assets/credits/*)
+           $(wildcard assets/credits/*) \
+           $(wildcard audio/*.bin)
 
 .PHONY: all run clean rebuild gfx
 

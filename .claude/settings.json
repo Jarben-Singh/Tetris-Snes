@@ -1,0 +1,29 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xxd audio/spc700.bin)",
+      "Bash(xxd audio/music_1.bin)",
+      "Bash(python \"C:/Users/ADMIN/AppData/Local/Temp/claude/32e104a978107cec/bc413b41-7845-4e49-a210-93f59b35e6ed/scratchpad/spcdis.py\" audio/spc700.bin 2 0x200 0x200 0x480)",
+      "Bash(cd \"C:/Users/ADMIN/Downloads/snesgss-master/snesgss-master/snes\" && ls -la && cat sneslib.h | grep -n -i -A3 \"spc\\\\|SCMD\" | head -80)",
+      "Read(//c/Users/ADMIN/Downloads/snesgss-master/snesgss-master/snes/**)",
+      "Bash(grep -n -i 'loop\\\\|^cmd\\\\|stopMusic\\\\|musicStop\\\\|$fe\\\\b\\\\|$ff\\\\b' spc700.asm)",
+      "Bash(python -)",
+      "Bash(grep -n \"\\\\$0[0-9A-F]\\\\b\\\\|DMA_\\\\|LDA \\\\$\\\\|STA \\\\$\" src/core/nmi.asm)",
+      "Bash(python \"C:/Users/ADMIN/AppData/Local/Temp/claude/32e104a978107cec/bc413b41-7845-4e49-a210-93f59b35e6ed/scratchpad/spcdis.py\" audio/spc700.bin 2 0x200 0x06c8 0x0740)",
+      "Bash(make)",
+      "Bash(../tools/wla-65816.exe -o ../build/main.o main.asm)",
+      "Bash(../tools/wlalink.exe -S -r ../linkfile ../build/main.sfc)",
+      "Bash(timeout 60 '/c/Users/ADMIN/Downloads/Mesen \\(Windows - net10.0 - AoT\\)/Mesen.exe' --testrunner build/main.sfc __TRACKED_VAR__/probe.lua)",
+      "Bash(echo \"exit=$?\")",
+      "PowerShell($sp = \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\32e104a978107cec\\\\bc413b41-7845-4e49-a210-93f59b35e6ed\\\\scratchpad\"; $p = Start-Process -FilePath \"C:\\\\Users\\\\ADMIN\\\\Downloads\\\\Mesen \\(Windows - net10.0 - AoT\\)\\\\Mesen.exe\" -ArgumentList \"--testrunner\", \"`\"$PWD\\\\build\\\\main.sfc`\"\", \"`\"$sp\\\\probe.lua`\"\" -RedirectStandardOutput \"$sp\\\\out.txt\" -RedirectStandardError \"$sp\\\\err.txt\" -PassThru -Wait -NoNewWindow; \"exit=$\\($p.ExitCode\\)\"; Get-Content \"$sp\\\\out.txt\" -TotalCount 100; Get-Content \"$sp\\\\err.txt\" -TotalCount 20)",
+      "Read(//c/Users/ADMIN/Downloads/**)",
+      "PowerShell($exe = Get-ChildItem \"$env:USERPROFILE\\\\Downloads\" -Filter \"Mesen.exe\" -Recurse -Depth 2 -ErrorAction SilentlyContinue | Select-Object -First 1; $exe.FullName; $sp = \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\32e104a978107cec\\\\bc413b41-7845-4e49-a210-93f59b35e6ed\\\\scratchpad\"; $p = Start-Process -FilePath $exe.FullName -ArgumentList \"--testrunner\", \"`\"$PWD\\\\build\\\\main.sfc`\"\", \"`\"$sp\\\\probe.lua`\"\" -RedirectStandardOutput \"$sp\\\\out.txt\" -RedirectStandardError \"$sp\\\\err.txt\" -PassThru -Wait -NoNewWindow; \"exit=$\\($p.ExitCode\\)\"; Get-Content \"$sp\\\\out.txt\" -TotalCount 100; Get-Content \"$sp\\\\err.txt\" -TotalCount 20)",
+      "PowerShell($sp = \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\32e104a978107cec\\\\bc413b41-7845-4e49-a210-93f59b35e6ed\\\\scratchpad\"; Expand-Archive -LiteralPath \"$env:USERPROFILE\\\\Downloads\\\\Mesen \\(Windows - net10.0 - AoT\\).zip\" -DestinationPath \"$sp\\\\mesen\" -Force; Get-ChildItem \"$sp\\\\mesen\" -Recurse -Depth 1 | Select-Object -First 10 FullName)",
+      "PowerShell($sp = \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\32e104a978107cec\\\\bc413b41-7845-4e49-a210-93f59b35e6ed\\\\scratchpad\"; $exe = \\(Get-ChildItem \"$sp\\\\mesen\" -Filter Mesen.exe -Recurse | Select-Object -First 1\\).FullName; $exe; $p = Start-Process -FilePath $exe -ArgumentList \"--testrunner\", \"`\"$PWD\\\\build\\\\main.sfc`\"\", \"`\"$sp\\\\probe.lua`\"\" -RedirectStandardOutput \"$sp\\\\out.txt\" -RedirectStandardError \"$sp\\\\err.txt\" -PassThru -Wait -NoNewWindow; \"exit=$\\($p.ExitCode\\)\"; Get-Content \"$sp\\\\out.txt\" -TotalCount 100; Get-Content \"$sp\\\\err.txt\" -TotalCount 20)",
+      "PowerShell($sp = \"C:\\\\Users\\\\ADMIN\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\32e104a978107cec\\\\bc413b41-7845-4e49-a210-93f59b35e6ed\\\\scratchpad\"; $p = Start-Process -FilePath \"$sp\\\\mesen\\\\Mesen.exe\" -ArgumentList \"--testrunner\", \"`\"$PWD\\\\build\\\\main.sfc`\"\", \"`\"$sp\\\\test.lua`\"\" -RedirectStandardOutput \"$sp\\\\out.txt\" -RedirectStandardError \"$sp\\\\err.txt\" -PassThru -Wait -NoNewWindow; \"exit=$\\($p.ExitCode\\)\"; Get-Content \"$sp\\\\out.txt\"; Get-Content \"$sp\\\\err.txt\" -TotalCount 20)",
+      "Bash(wc -c *)",
+      "Bash(xargs -r -d '\\\\n' git check-ignore -v)",
+      "Bash(git ls-remote *)"
+    ]
+  }
+}

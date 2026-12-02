@@ -67,6 +67,12 @@ Start:
     LDA #$00
     STA $4200           ; NMITIMEN - deshabilitar NMI por ahora
 
+    ; Subir el driver de sonido al SPC700 (engine/audio.asm).
+    ; La musica empieza con la partida (StartGame).
+    JSR AudioInit
+    SEP #$20
+    .ACCU 8
+
     ; --------------------------------------------------------
     ; Pantallas de arranque, cada una con fundido a negro,
     ; antes de la pantalla de inicio: creditos y luego el
@@ -360,6 +366,7 @@ PieceTileTable:
 .INCLUDE "engine/dma.asm"
 .INCLUDE "engine/ppu.asm"
 .INCLUDE "engine/sram.asm"
+.INCLUDE "engine/audio.asm"
 
 
 ; ------------------------------------------------------------
@@ -399,5 +406,20 @@ PieceTileTable:
 .SECTION "SplashData"
 
 .INCLUDE "data/Splash_data.as"
+
+.ENDS
+
+; ------------------------------------------------------------
+; Audio (exportado con SNES GSS, ver engine/audio.asm). Cada
+; .bin empieza con 2 bytes de tamano.
+; ------------------------------------------------------------
+.BANK 3 SLOT 0
+.ORG 0
+.SECTION "AudioData"
+
+Spc700Driver:               ; driver del SPC700 (~16 KB)
+.INCBIN "../audio/spc700.bin"
+Music1Data:                 ; cancion de fondo de la partida
+.INCBIN "../audio/music_1.bin"
 
 .ENDS
